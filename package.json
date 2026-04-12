@@ -13,22 +13,22 @@
     "lint": "tsc --noEmit"
   },
   "dependencies": {
-    "hono": "^4.3.0",
+    "@ai-sdk/openai": "^1.0.0",
     "@hono/node-server": "^1.8.0",
     "ai": "^4.0.0",
-    "@ai-sdk/openai": "^1.0.0",
-    "zod": "^3.22.4",
-    "sharp": "^0.33.0",
-    "js-yaml": "^4.1.0",
     "dotenv": "^16.3.1",
-    "hono-rate-limiter": "^0.1.0"
+    "hono": "^4.12.12",
+    "hono-rate-limiter": "^0.1.0",
+    "js-yaml": "^4.1.0",
+    "sharp": "^0.33.0",
+    "zod": "^3.22.4"
   },
   "devDependencies": {
-    "typescript": "^5.3.3",
-    "@types/node": "^20.10.6",
     "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.10.6",
     "@types/sharp": "^0.31.1",
-    "vitest": "^1.1.0",
-    "tsx": "^4.7.0"
+    "tsx": "^4.21.0",
+    "typescript": "^5.3.3",
+    "vitest": "^1.1.0"
   }
 }

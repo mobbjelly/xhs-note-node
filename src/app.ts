@@ -1,5 +1,6 @@
 import { Hono } from 'hono'
 import { logger } from 'hono/logger'
+import { cors } from 'hono/cors'
 import xhsNoteRouter from './api/routes/xhsNote'
 import healthRouter from './api/routes/health'
 
@@ -16,6 +17,16 @@ export function createApp(): Hono<{
 
   // Middleware
   app.use(logger())
+  app.use(
+    '/api/*',
+    cors({
+      origin: 'http://localhost:3000',
+      allowMethods: ['POST', 'GET', 'OPTIONS'],
+      allowHeaders: ['Content-Type', 'X-API-Key', 'X-Request-ID'],
+      exposeHeaders: ['X-Request-ID'],
+      maxAge: 600,
+    }),
+  )
 
   // Request ID middleware
   app.use(async (c, next) => {
