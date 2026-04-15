@@ -1,4 +1,4 @@
-# XHS Note Generator
+# 小红书爆款笔记生成器
 
 Node.js + Vercel AI SDK implementation of the Xiaohongshu (小红书) viral note generation system.
 
